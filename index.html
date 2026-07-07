@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>果遇日和｜檸好時光海鹽脆皮果</title>
+    <meta
+      name="description"
+      content="果遇日和檸好時光海鹽脆皮果，清新檸檬、日曬海鹽、脆皮工藝，一口享受酸甜鹹香。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#hero" aria-label="回到首頁">
+        <span class="brand-mark" aria-hidden="true">檸</span>
+        <span>
+          <strong>果遇日和</strong>
+          <small>guo yu ri he</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="主要導覽">
+        <a href="#hero">首頁</a>
+        <a href="#product">商品介紹</a>
+        <a href="#moments">檸好時光</a>
+        <a href="#quality">品質保證</a>
+        <a href="#faq">常見問題</a>
+      </nav>
+      <button class="cart-button" type="button" data-open-cart aria-label="開啟購物車">
+        <span aria-hidden="true">購物車</span>
+        <strong id="cartCount">0</strong>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">清新 x 健康 x 無負擔</p>
+          <h1>檸好時光<br />從一口開始！</h1>
+          <p class="hero-subtitle">
+            新鮮檸檬遇上日曬海鹽，外層爽脆、內裡酸甜，辦公、追劇、旅行都能隨手分享。
+          </p>
+          <div class="hero-actions">
+            <button class="primary-action" type="button" data-add-to-cart="single">
+              加入購物車
+            </button>
+            <a class="secondary-action" href="#shop">立即選購</a>
+          </div>
+          <div class="benefit-grid" aria-label="商品特色">
+            <button type="button" data-benefit="鹹甜開胃">
+              <span>檸</span>
+              <strong>鹹甜開胃</strong>
+              <small>清爽檸香</small>
+            </button>
+            <button type="button" data-benefit="日曬海鹽">
+              <span>鹽</span>
+              <strong>日曬海鹽</strong>
+              <small>提味不死鹹</small>
+            </button>
+            <button type="button" data-benefit="脆皮口感">
+              <span>脆</span>
+              <strong>脆皮口感</strong>
+              <small>酥脆不黏牙</small>
+            </button>
+            <button type="button" data-benefit="安心製程">
+              <span>安</span>
+              <strong>天然健康</strong>
+              <small>無人工添加</small>
+            </button>
+          </div>
+          <p class="benefit-note" id="benefitNote" aria-live="polite">
+            點選上方功能鍵，可查看每個特色的對應說明。
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-label="商品包裝展示">
+          <div class="sun-card">
+            <div class="pack-shot">
+              <span class="pack-logo">果遇日和</span>
+              <strong>檸好<br />海鹽脆皮果</strong>
+              <div class="pack-lemons" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <small>清新檸香｜海鹽提味</small>
+            </div>
+            <div class="lemon-bowl" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <p class="round-badge">每日一點<br />幸福滿點</p>
+        </div>
+      </section>
+
+      <section class="ingredients section" id="product">
+        <div class="section-heading">
+          <p class="eyebrow">嚴選食材・自然的美味</p>
+          <h2>每一口都是大自然的純粹餽贈</h2>
+        </div>
+        <div class="ingredient-grid">
+          <article>
+            <div class="ingredient-image lemon-photo" aria-hidden="true"></div>
+            <h3>新鮮檸檬</h3>
+            <p>嚴選鮮摘檸檬，保留果香與清新酸甜。</p>
+            <button type="button" data-detail="lemon">查看亮點</button>
+          </article>
+          <article>
+            <div class="ingredient-image salt-photo" aria-hidden="true"></div>
+            <h3>日曬海鹽</h3>
+            <p>高品質日曬海鹽，讓香氣更有層次。</p>
+            <button type="button" data-detail="salt">查看亮點</button>
+          </article>
+          <article>
+            <div class="ingredient-image crisp-photo" aria-hidden="true"></div>
+            <h3>脆皮工藝</h3>
+            <p>獨特脆皮包覆，酸甜口感不黏牙。</p>
+            <button type="button" data-detail="crisp">查看亮點</button>
+          </article>
+          <article>
+            <div class="ingredient-image leaf-photo" aria-hidden="true"></div>
+            <h3>安心製程</h3>
+            <p>無人工添加，吃得安心、分享放心。</p>
+            <button type="button" data-detail="care">查看亮點</button>
+          </article>
+        </div>
+        <div class="detail-panel" id="ingredientDetail" aria-live="polite">
+          先點選任一食材卡的功能鍵，這裡會顯示對應說明。
+        </div>
+      </section>
+
+      <section class="layers section" id="moments">
+        <div class="section-heading">
+          <p class="eyebrow">酸甜鹹香・多層次口感</p>
+          <h2>清新檸檬香，滿足一口接一口</h2>
+        </div>
+        <div class="taste-layout">
+          <div class="taste-tabs" role="tablist" aria-label="口感層次">
+            <button class="active" type="button" role="tab" data-taste="shell">爽脆外殼</button>
+            <button type="button" role="tab" data-taste="salt">海鹽提味</button>
+            <button type="button" role="tab" data-taste="fruit">果肉內餡</button>
+          </div>
+          <div class="taste-card" id="tasteCard" aria-live="polite">
+            <h3>爽脆外殼</h3>
+            <p>入口先感受到俐落脆感，乾爽不黏手，適合隨時補充小確幸。</p>
+          </div>
+          <div class="usage-row" aria-label="食用情境">
+            <button type="button" data-use="開胃解膩">開胃解膩</button>
+            <button type="button" data-use="追劇零食">追劇零食</button>
+            <button type="button" data-use="辦公室點心">辦公室點心</button>
+            <button type="button" data-use="旅行隨身包">旅行隨身包</button>
+          </div>
+          <p class="usage-note" id="usageNote">選擇情境功能鍵，會推薦適合的購買組合。</p>
+        </div>
+      </section>
+
+      <section class="share section">
+        <div class="share-visual">
+          <img src="assets/reference-design.jpg" alt="果遇日和檸好時光商品形象圖" />
+        </div>
+        <div class="share-copy">
+          <p class="eyebrow">美味隨時享受・分享更幸福</p>
+          <h2>獨立包裝，日常與外出都方便</h2>
+          <div class="share-grid">
+            <button type="button" data-share="single">
+              <strong>獨立包裝</strong>
+              <span>方便攜帶，衛生不沾手。</span>
+            </button>
+            <button type="button" data-share="anytime">
+              <strong>隨時享用</strong>
+              <span>居家、辦公、外出都適合。</span>
+            </button>
+            <button type="button" data-share="gift">
+              <strong>分享美味</strong>
+              <span>與家人朋友一起分享幸福。</span>
+            </button>
+          </div>
+          <p class="share-note" id="shareNote">點選任一功能鍵，可查看分享情境提醒。</p>
+        </div>
+      </section>
+
+      <section class="shop section" id="shop">
+        <div class="section-heading">
+          <p class="eyebrow">立即選購</p>
+          <h2>選擇你的檸好時光</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <p class="tag">嚐鮮首選</p>
+            <h3>單包嚐鮮組</h3>
+            <p>1 包海鹽脆皮果，適合第一次品嚐。</p>
+            <strong class="price">NT$199</strong>
+            <button type="button" data-add-to-cart="single">加入購物車</button>
+          </article>
+          <article class="product-card featured">
+            <p class="tag">人氣推薦</p>
+            <h3>三包分享組</h3>
+            <p>3 包組合，辦公室、追劇、家人分享都剛好。</p>
+            <strong class="price">NT$549</strong>
+            <button type="button" data-add-to-cart="triple">加入購物車</button>
+          </article>
+          <article class="product-card">
+            <p class="tag">補貨划算</p>
+            <h3>六包幸福組</h3>
+            <p>6 包組合，日常補貨與送禮更實用。</p>
+            <strong class="price">NT$999</strong>
+            <button type="button" data-add-to-cart="family">加入購物車</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="quality section" id="quality">
+        <div class="section-heading">
+          <p class="eyebrow">品質保證</p>
+          <h2>天然取材，安心製作</h2>
+        </div>
+        <div class="quality-grid">
+          <button type="button" data-quality="source">
+            <strong>天然取材</strong>
+            <span>嚴選檸檬與海鹽，保留自然風味。</span>
+          </button>
+          <button type="button" data-quality="light">
+            <strong>低脂配方</strong>
+            <span>輕盈點心，降低日常負擔。</span>
+          </button>
+          <button type="button" data-quality="check">
+            <strong>品質把關</strong>
+            <span>製程檢核，維持每批穩定口感。</span>
+          </button>
+          <button type="button" data-quality="tw">
+            <strong>台灣監製</strong>
+            <span>從風味到包裝，都以安心為優先。</span>
+          </button>
+        </div>
+        <p class="quality-note" id="qualityNote">點選品質功能鍵，可查看更完整保證說明。</p>
+      </section>
+
+      <section class="faq section" id="faq">
+        <div class="section-heading">
+          <p class="eyebrow">常見問題</p>
+          <h2>購買前可以先看這裡</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>商品會很鹹嗎？</summary>
+            <p>不會，海鹽主要用來提味，整體是清新檸檬酸甜加上微鹹尾韻。</p>
+          </details>
+          <details>
+            <summary>加入購物車後可以調整數量嗎？</summary>
+            <p>可以，點右上角購物車即可增加、減少或移除商品。</p>
+          </details>
+          <details>
+            <summary>網站可以直接下單嗎？</summary>
+            <p>目前提供前台下單表單與訂單摘要示範，正式收款可再串接金流或表單後台。</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-top" type="button" data-scroll-top aria-label="回到頁首">↑</button>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="購物車">
+      <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <div class="cart-header">
+          <h2 id="cartTitle">購物車</h2>
+          <button type="button" data-close-cart aria-label="關閉購物車">關閉</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-summary">
+          <span>小計</span>
+          <strong id="cartTotal">NT$0</strong>
+        </div>
+        <form class="checkout-form" id="checkoutForm">
+          <label>
+            姓名
+            <input name="name" autocomplete="name" required />
+          </label>
+          <label>
+            手機
+            <input name="phone" inputmode="tel" autocomplete="tel" required />
+          </label>
+          <label>
+            配送地址
+            <input name="address" autocomplete="street-address" required />
+          </label>
+          <label>
+            付款方式
+            <select name="payment" required>
+              <option value="">請選擇</option>
+              <option value="貨到付款">貨到付款</option>
+              <option value="銀行轉帳">銀行轉帳</option>
+              <option value="LINE Pay">LINE Pay</option>
+            </select>
+          </label>
+          <button class="primary-action" type="submit">送出訂單</button>
+        </form>
+        <p class="order-message" id="orderMessage" aria-live="polite"></p>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+      <strong>果遇日和</strong>
+      <span>檸好時光海鹽脆皮果｜清新、健康、無負擔</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
